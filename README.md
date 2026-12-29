@@ -2,7 +2,7 @@
 
 A dark Omarchy theme. A model town in painted blue, brick orange and plastic green.
 
-![A small white chapel built on a boat sails a bright blue canal between model houses, with a code file, a file list and a system monitor in near-black and blue](preview.png)
+![A small white chapel built on a boat sails a bright blue canal between model houses, with the palette card and a small system monitor in near-black and blue](preview.png)
 
 ## Install
 
