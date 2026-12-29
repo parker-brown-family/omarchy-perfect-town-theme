@@ -4,6 +4,10 @@ A dark Omarchy theme. A model town in painted blue, brick orange and plastic gre
 
 ![A small white chapel built on a boat sails a bright blue canal between model houses, with a small Terminal Delight window, the palette card and a system monitor in near-black and blue](preview.png)
 
+![The chapel boat sails up the canal towards you](https://raw.githubusercontent.com/parker-brown-family/omarchy-perfect-town-theme/65d7c621a1610fed58269bde4ad715e9cb9fbc75/film-1.webp)
+
+The chapel boat opens with this film: it sails up the canal towards you.
+
 ## Install
 
 ```
